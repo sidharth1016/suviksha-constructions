@@ -4,7 +4,7 @@ import SectionHeading from '../components/common/SectionHeading.jsx'
 import { projects } from '../utils/constants.js'
 import { useDocumentTitle } from '../hooks/useDocumentTitle.js'
 
-const categories = ['All', 'Residential', 'Commercial']
+const categories = ['All', ...new Set(projects.map((p) => p.category))]
 
 function Projects() {
   useDocumentTitle('Projects')
