@@ -45,13 +45,15 @@ function Navbar() {
           className="rounded-full bg-white/10 px-4 py-2 text-sm text-white md:hidden"
           onClick={() => setOpen((prev) => !prev)}
           aria-label="Toggle menu"
+          aria-expanded={open}
+          aria-controls="mobile-menu"
         >
           {open ? 'Close' : 'Menu'}
         </button>
       </nav>
 
       {open && (
-        <ul className="mx-auto mt-2 flex max-w-6xl flex-col gap-1 rounded-3xl border border-white/10 bg-ink/90 p-3 backdrop-blur-xl md:hidden">
+        <ul id="mobile-menu" className="mx-auto mt-2 flex max-w-6xl flex-col gap-1 rounded-3xl border border-white/10 bg-ink/90 p-3 backdrop-blur-xl md:hidden">
           {links.map((link) => (
             <li key={link.to}>
               <NavLink to={link.to} onClick={() => setOpen(false)} className={linkClass}>
