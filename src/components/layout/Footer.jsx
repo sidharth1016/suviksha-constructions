@@ -1,3 +1,5 @@
+import { companyInfo } from '../../utils/constants.js'
+
 function Footer() {
   const year = new Date().getFullYear()
 
@@ -14,9 +16,13 @@ function Footer() {
 
           <div>
             <h4 className="text-sm font-medium uppercase tracking-widest text-white">Contact</h4>
-            <p className="mt-3 text-sm">Suresh Kavati</p>
-            <a href="tel:+917981862706" className="text-sm hover:text-white">+91 79818 62706</a>
-            <p className="text-sm">info@suvikshaconstructions.com</p>
+            <p className="mt-3 text-sm">{companyInfo.contactPerson}</p>
+            <a href={companyInfo.phoneHref} className="block text-sm hover:text-white">
+              {companyInfo.phone}
+            </a>
+            <a href={companyInfo.emailHref} className="block text-sm hover:text-white">
+              {companyInfo.email}
+            </a>
           </div>
 
           <div>
