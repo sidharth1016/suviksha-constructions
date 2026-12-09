@@ -2,8 +2,10 @@ import SectionHeading from '../components/common/SectionHeading.jsx'
 import Button from '../components/common/Button.jsx'
 import { useContactForm } from '../hooks/useContactForm.js'
 import { companyInfo } from '../utils/constants.js'
+import { useDocumentTitle } from '../hooks/useDocumentTitle.js'
 
 function Contact() {
+  useDocumentTitle('Contact Us')
   const { values, submitted, handleChange, handleSubmit } = useContactForm()
 
   return (

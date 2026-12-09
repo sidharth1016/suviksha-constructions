@@ -1,6 +1,8 @@
 import { Link } from 'react-router-dom'
+import { useDocumentTitle } from '../hooks/useDocumentTitle.js'
 
 function NotFound() {
+  useDocumentTitle('Page Not Found')
   return (
     <section className="mx-auto flex max-w-2xl flex-col items-center px-4 py-32 text-center">
       <h1 className="text-6xl font-bold text-brand">404</h1>

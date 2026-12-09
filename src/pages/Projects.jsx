@@ -2,10 +2,12 @@ import { useState } from 'react'
 import ProjectCard from '../components/common/ProjectCard.jsx'
 import SectionHeading from '../components/common/SectionHeading.jsx'
 import { projects } from '../utils/constants.js'
+import { useDocumentTitle } from '../hooks/useDocumentTitle.js'
 
 const categories = ['All', 'Residential', 'Commercial']
 
 function Projects() {
+  useDocumentTitle('Projects')
   const [filter, setFilter] = useState('All')
 
   const filtered =

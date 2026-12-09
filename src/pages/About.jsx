@@ -1,4 +1,5 @@
 import SectionHeading from '../components/common/SectionHeading.jsx'
+import { useDocumentTitle } from '../hooks/useDocumentTitle.js'
 
 const stats = [
   { value: '15+', label: 'Years of Experience' },
@@ -7,6 +8,7 @@ const stats = [
 ]
 
 function About() {
+  useDocumentTitle('About Us')
   return (
     <section className="mx-auto max-w-4xl px-4 py-20">
       <SectionHeading eyebrow="About Us" title="Who We Are" />
