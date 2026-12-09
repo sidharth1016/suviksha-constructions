@@ -1,5 +1,4 @@
 import { Link } from 'react-router-dom'
-import Button from '../common/Button.jsx'
 
 function ContactCTA() {
   return (
@@ -9,8 +8,11 @@ function ContactCTA() {
         <p className="mx-auto mt-4 max-w-xl text-ink/70">
           Reach out to our team for a free consultation and quote.
         </p>
-        <Link to="/contact" className="mt-8 inline-block">
-          <Button className="bg-ink text-white hover:bg-ink-raised">Contact Us</Button>
+        <Link
+          to="/contact"
+          className="mt-8 inline-block rounded-full bg-ink px-7 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-ink-raised"
+        >
+          Contact Us
         </Link>
       </div>
     </section>
