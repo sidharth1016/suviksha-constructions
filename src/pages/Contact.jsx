@@ -61,6 +61,7 @@ function Contact() {
           <input
             type="text"
             name="name"
+            aria-label="Your Name"
             placeholder="Your Name"
             value={values.name}
             onChange={handleChange}
@@ -70,6 +71,7 @@ function Contact() {
           <input
             type="email"
             name="email"
+            aria-label="Your Email"
             placeholder="Your Email"
             value={values.email}
             onChange={handleChange}
@@ -79,6 +81,7 @@ function Contact() {
           <input
             type="tel"
             name="phone"
+            aria-label="Your Phone"
             placeholder="Your Phone"
             value={values.phone}
             onChange={handleChange}
@@ -86,6 +89,7 @@ function Contact() {
           />
           <textarea
             name="message"
+            aria-label="Your Message"
             placeholder="Your Message"
             rows="4"
             value={values.message}
