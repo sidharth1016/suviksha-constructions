@@ -32,7 +32,7 @@ function Footer() {
         </div>
 
         <p className="mt-10 border-t border-white/10 pt-6 text-center text-xs text-white/40">
-          &copy; {year} Suviksha Constructions. All rights reserved.
+          &copy; {year} {companyInfo.name}. All rights reserved.
         </p>
       </div>
     </footer>
