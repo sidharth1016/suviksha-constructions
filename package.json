@@ -2,6 +2,7 @@
   "name": "suviksha-constructions",
   "private": true,
   "version": "0.1.0",
+  "description": "Website for Suviksha Constructions",
   "type": "module",
   "scripts": {
     "dev": "vite",
