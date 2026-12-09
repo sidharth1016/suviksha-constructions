@@ -21,7 +21,9 @@ function Projects() {
         {categories.map((category) => (
           <button
             key={category}
+            type="button"
             onClick={() => setFilter(category)}
+            aria-pressed={filter === category}
             className={`rounded-full px-4 py-1.5 text-sm font-medium transition-colors ${
               filter === category
                 ? 'bg-brand text-ink'
