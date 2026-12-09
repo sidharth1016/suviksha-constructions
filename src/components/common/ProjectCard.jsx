@@ -34,6 +34,7 @@ function ProjectCard({ project }) {
           <CardItem
             translateZ={20}
             as="button"
+            type="button"
             className="rounded-full bg-brand px-5 py-2 text-xs font-bold text-ink"
           >
             View
