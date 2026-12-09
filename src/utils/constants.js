@@ -118,5 +118,6 @@ export const companyInfo = {
     'https://maps.google.com/maps?q=Honda+BigWing+RP+Road+Sales+%26+Service,+Bansilalpet,+Secunderabad&z=17&output=embed',
   mapUrl: 'https://maps.app.goo.gl/VjMq4YbAPpU6XiKC6?g_st=awb',
   email: 'info@suvikshaconstructions.com',
+  emailHref: 'mailto:info@suvikshaconstructions.com',
   address: 'Your Address, City, State, PIN',
 }

@@ -20,7 +20,12 @@ function Contact() {
               {companyInfo.phone}
             </a>
           </p>
-          <p className="text-sm text-white/60">Email: {companyInfo.email}</p>
+          <p className="text-sm text-white/60">
+            Email:{' '}
+            <a href={companyInfo.emailHref} className="hover:text-brand">
+              {companyInfo.email}
+            </a>
+          </p>
           <p className="text-sm text-white/60">Address: {companyInfo.address}</p>
 
           <div className="relative mt-6 h-56 w-full max-w-sm overflow-hidden rounded-3xl border border-white/10 bg-ink-raised">
